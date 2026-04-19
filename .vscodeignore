@@ -1,0 +1,20 @@
+.vscode/**
+.vscode-test/**
+out/**
+node_modules/**
+src/**
+.gitignore
+.yarnrc
+esbuild.js
+vsc-extension-quickstart.md
+**/tsconfig.json
+**/eslint.config.mjs
+**/*.map
+**/*.ts
+**/.vscode-test.*
+
+# On ignore tout le dossier de l'UI (source)
+webview-ui/**
+
+# Sauf le dossier dist de l'UI (le code compilé)
+!webview-ui/dist/** 
